@@ -58,3 +58,33 @@ textarea{
 ul{
     color:#f0f0f0;
 }
+/* Make the page responsive on mobile */
+html {
+  box-sizing: border-box;
+  font-size: 100%;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+/* For the Image scale */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* stop overflow on small screens */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* This  code for smaller screens eg. iphone x */
+@media (max-width: 768px) {
+  * {
+    max-width: 100% !important;
+  }
+}
