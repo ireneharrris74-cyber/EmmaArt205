@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color:rgb(42,42,70);
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+aside {
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin-top: 20px;
+}
+.f{
+    border: 1px solid gray;
+    background-color: gray;
+    width: 300px;
+    height:400px;
+    padding: 30px;
+    margin:auto;
+}
+button{
+    width: 300px;
+    height: 40px;
+    background-color:red;
+    border: 1px;
+    border-radius: 3px;
+    color: white;
+}
+input{
+    width: 300px;
+    height: 30px;
+    border-radius: 3px;
+}
+textarea{
+    width: 300px;
+    height: 100px;
+    border-radius: 3px;
+}
+ul{
+    color:#f0f0f0;
+}
